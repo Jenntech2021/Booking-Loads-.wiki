@@ -9,6 +9,7 @@ Here you can learn how to navigate in Transportation Management Online system.
 1. Google Search Sylectus Omnitracs 
 
  Enter  Corporate ID and password, User and password
+![](https://github.com/Jenntech2021/Booking-Loads-/blob/main/Userid.PNG)
 
 
  There it will bring you to Posted Orders screen where you will put in your queries 
