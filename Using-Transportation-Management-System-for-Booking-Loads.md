@@ -16,11 +16,11 @@ Here you can learn how to navigate in Transportation Management Online system.
 2. There it will bring you to Posted Orders screen where you will put in your queries 
       > Click on Show/Hide Search Fields
      ### EXAMPLE
-![](https://github.com/Jenntech2021/Booking-Loads-/blob/main/snapshot%20example.PNG) 
+ 
 
 In the Fields spots put Deadhead miles, City and State
 
-![](https://github.com/Jenntech2021/Booking-Loads-/blob/main/snapshot%20example.PNG)
+
 
 Click on the desired load number once you click on the number it will bring up information on that particular load.
 
