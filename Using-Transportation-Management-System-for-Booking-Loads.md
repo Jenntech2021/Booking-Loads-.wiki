@@ -1,11 +1,9 @@
-#Beginner Guide on booking-Loads- wiki!
+#Beginners Guide on How-To Book Loads - wiki!
 
 **Overview**
 ***
-
-Here you can learn how to navigate in Transportation Management Online system. You will have a Gmail account to go with Load-board to be able to email brokers on available loads
-
-> Instruction on How-to operate Sylectus Loadboard
+**Instructions**
+Here you can learn how to navigate in Transportation Management Online system. 
 
 1. Google Search Sylectus Omnitracs 
 ![image](https://user-images.githubusercontent.com/93095252/200393434-345d5188-9d5a-4ece-a460-f1eead6410c4.png)
@@ -20,4 +18,5 @@ Here you can learn how to navigate in Transportation Management Online system. Y
 ![](https://github.com/Jenntech2021/Booking-Loads-/blob/main/snapshot%20example.PNG) 
 
 In the Fields spots put Deadhead miles, City and State
+
 
