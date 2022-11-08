@@ -21,7 +21,6 @@ Here you can learn how to navigate in Transportation Management Online system.
 In the Fields spots put Deadhead miles, City and State
 
 
-
 Click on the desired load number once you click on the number it will bring up information on that particular load.
 
 ![](https://github.com/Jenntech2021/Booking-Loads-/blob/main/snapshot%20example.PNG)
