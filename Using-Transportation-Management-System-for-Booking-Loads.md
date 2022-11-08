@@ -1,10 +1,9 @@
-# Welcome to the Booking-Loads- wiki!
+#Beginner Guide on booking-Loads- wiki!
 
 **Overview**
 ***
 
-Here you can learn how to navigate in Transportation Management Online system. You will a Gmail account to go with Loadboard to be able to email brokers on available loads
-
+Here you can learn how to navigate in Transportation Management Online system. You will have a Gmail account to go with Load-board to be able to email brokers on available loads
 
 > Instruction on How-to operate Sylectus Loadboard
 
@@ -17,13 +16,8 @@ Here you can learn how to navigate in Transportation Management Online system. Y
 
 2. There it will bring you to Post Orders screen where you will put in your queries 
       > Click on Show/Hide Search Fields
-       > Examples are as followed 
+     ### EXAMPLE
+![](https://github.com/Jenntech2021/Booking-Loads-/blob/main/snapshot%20example.PNG) 
 
-3. Open up Gmail Account and click on search engine and put the order number in and search, the system automactically brings up the email.
-you can go and hit reply.
-
-Let your email contain important information like the details of the load and what type of equipment you are operating for this load
-
-
-
+In the Fields spots put Deadhead miles, City and State
 
